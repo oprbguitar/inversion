@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-03T13:04:58+00:00",
- "actualizado_pe": "03/12/2026 13:04",
+ "actualizado": "2026-12-04T11:25:00+00:00",
+ "actualizado_pe": "04/12/2026 11:25",
  "fuentes": {
   "bcrp": {
    "estado": "ok",
@@ -440,19 +440,18 @@
      "CRAC Los Andes",
      "CRAC Prymera",
      "CRAC Incasur",
-     "CRAC Del Centro",
      "CRAC Cencosud Scotia"
     ]
    }
   },
-  "total": 41,
+  "total": 40,
   "nota": "Miembros del Fondo de Seguro de Depositos, administrado por la SBS. Equivale a las empresas autorizadas a captar depositos del publico. Las cooperativas (COOPAC) no son miembros del FSD: cuentan con un fondo propio."
  },
  "tipo_cambio": {
-  "compra": 3.471,
+  "compra": 3.473,
   "venta": 3.477,
-  "promedio": 3.474,
-  "fecha": "2026-12-03",
+  "promedio": 3.475,
+  "fecha": "2026-12-04",
   "origen": "SUNAT",
   "fuente": "https://api.apis.net.pe/v1/tipo-cambio-sunat"
  }
