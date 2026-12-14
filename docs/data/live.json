@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-13T02:32:50+00:00",
- "actualizado_pe": "13/12/2026 02:32",
+ "actualizado": "2026-12-14T02:19:00+00:00",
+ "actualizado_pe": "14/12/2026 02:19",
  "fuentes": {
   "bcrp": {
    "estado": "ok",
@@ -451,7 +451,7 @@
   "compra": 3.466,
   "venta": 3.471,
   "promedio": 3.4685,
-  "fecha": "2026-12-12",
+  "fecha": "2026-12-13",
   "origen": "SUNAT",
   "fuente": "https://api.apis.net.pe/v1/tipo-cambio-sunat"
  }
