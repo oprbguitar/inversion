@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-17T02:59:13+00:00",
- "actualizado_pe": "17/12/2026 02:59",
+ "actualizado": "2026-12-17T17:02:47+00:00",
+ "actualizado_pe": "17/12/2026 17:02",
  "fuentes": {
   "bcrp": {
    "estado": "ok",
@@ -448,10 +448,10 @@
   "nota": "Miembros del Fondo de Seguro de Depositos, administrado por la SBS. Equivale a las empresas autorizadas a captar depositos del publico. Las cooperativas (COOPAC) no son miembros del FSD: cuentan con un fondo propio."
  },
  "tipo_cambio": {
-  "compra": 3.471,
-  "venta": 3.478,
-  "promedio": 3.4745,
-  "fecha": "2026-12-16",
+  "compra": 3.473,
+  "venta": 3.48,
+  "promedio": 3.4765,
+  "fecha": "2026-12-17",
   "origen": "SUNAT",
   "fuente": "https://api.apis.net.pe/v1/tipo-cambio-sunat"
  }
