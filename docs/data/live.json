@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-31T18:22:44+00:00",
- "actualizado_pe": "31/12/2026 18:22",
+ "actualizado": "2027-01-01T03:30:05+00:00",
+ "actualizado_pe": "01/01/2027 03:30",
  "fuentes": {
   "bcrp": {
    "estado": "ok",
@@ -24,11 +24,6 @@
   "mes_vigente": "2026-12",
   "etiqueta_vigente": "Dic.2026",
   "serie": [
-   {
-    "mes": "2023-12",
-    "tasa": 0.0675,
-    "etiqueta": "Dic.2023"
-   },
    {
     "mes": "2024-01",
     "tasa": 0.065,
@@ -212,7 +207,7 @@
   ],
   "serie_id": "PD04722MM",
   "fuente": "https://estadisticas.bcrp.gob.pe/estadisticas/series/mensuales/resultados/PD04722MM/html",
-  "api": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD04722MM/json/2023-12/2026-12/esp"
+  "api": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD04722MM/json/2024-01/2027-01/esp"
  },
  "comparabien": {
   "fuente": "https://comparabien.com.pe/ahorros",
